@@ -93,7 +93,9 @@ export const Contact = () => {
             </button>
           </form>
            <h4 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
-            Or Give me a ring at: 0979341580
+            <br />
+            <br />
+            Or Give me a Ring at: +251 979341580
           </h4>
         </div>
       </RevealOnScroll>
