@@ -10,9 +10,9 @@ export const Projects = () => {
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59, 130, 246, 0.2)] transition">
-            <h3 className="text-xl font-bold mb-2">Travel Agency</h3>
+            <h3 className="text-xl font-bold mb-2">JS Mastery</h3>
             <p className="text-gray-400 mb-4">
-              Built <strong>tour.af</strong> as a freelancer part of a team,  for a travel agency, focusing on a clean, responsive design and smooth user experience. I helped with the entire development process—from planning and UI/UX design to front-end and back-end implementation—ensuring the platform is fast, reliable, and easy for users to explore and book tours across Afghanistan.
+              Built <strong>JSMastery</strong> as a freelancer part of a team,  The no.1 platform to go from beginner to advanced developer, focusing on a clean, responsive design and smooth user experience. I helped with the entire development process—from planning and UI/UX design to front-end and back-end implementation—ensuring the platform is fast, reliable, and easy for users.
 
             </p>
             <div className="flex flex-wrap gap-2 mb-4">
@@ -29,7 +29,7 @@ export const Projects = () => {
             </div>
             <div className="flex justify-start items-center">
               <a
-                href="https://tour.af/"
+                href="https://jsmastery.com/"
                 className="text-blue-400 hover:text-blue-300 transition-colors my-2"
               >
                 View Project
@@ -37,9 +37,9 @@ export const Projects = () => {
             </div>
           </div>
            <div className="p-6 rounded-xl border border-white/10 hover:-translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59, 130, 246, 0.2)] transition">
-            <h3 className="text-xl font-bold mb-2">Job Portal</h3>
+            <h3 className="text-xl font-bold mb-2">ECommerce</h3>
             <p className="text-gray-400 mb-4">
-             Built <strong>talents.af</strong> as a user-friendly, responsive job platform for Afghan professionals. Helped with the full development process to deliver a fast, secure site connecting users with remote and visa-sponsored jobs.
+             Built <strong>ECommerce</strong> as a user-friendly, responsive commerce application. Helped with the full development process to deliver a fast, secure site connecting users.
             </p>
             <div className="flex flex-wrap gap-2 mb-4">
               {["UI/UX", "MERN", "TailwindCSS", "React.js", "Node.js", "Express.js", "MySQL"].map(
@@ -55,7 +55,7 @@ export const Projects = () => {
             </div>
             <div className="flex justify-start items-center">
               <a
-                href="https://talents.af/"
+                href="https://oscarcommerce.com/"
                 className="text-blue-400 hover:text-blue-300 transition-colors my-2"
               >
                 View Project
